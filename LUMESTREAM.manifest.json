@@ -1,0 +1,109 @@
+{
+  "id": "com.lumestream",
+  "version": "3.0.0",
+  "name": "LUMESTREAM",
+  "description": "Configuração de provedores oficiais de conteúdo.",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie",
+    "series",
+    "tv"
+  ],
+  "idPrefixes": [
+    "tt",
+    "cs:",
+    "tmdb:",
+    "rdc:"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "lumestream-tv",
+      "name": "TV ao vivo",
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": false,
+          "options": [
+            "Canais Abertos",
+            "Infantil",
+            "Filmes e Séries",
+            "Animes",
+            "Esportes",
+            "Notícias",
+            "Documentários",
+            "Entretenimento"
+          ]
+        },
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip",
+          "isRequired": false
+        }
+      ]
+    }
+  ],
+  "config": [
+    {
+      "key": "providers.iptv",
+      "type": "checkbox",
+      "title": "IPTV autorizado",
+      "default": "checked"
+    },
+    {
+      "key": "providers.plutotv",
+      "type": "checkbox",
+      "title": "Pluto TV",
+      "default": "checked"
+    },
+    {
+      "key": "providers.plex",
+      "type": "checkbox",
+      "title": "Plex",
+      "default": "checked"
+    },
+    {
+      "key": "providers.runtime",
+      "type": "checkbox",
+      "title": "Runtime",
+      "default": "checked"
+    },
+    {
+      "key": "providers.rakuten",
+      "type": "checkbox",
+      "title": "Rakuten TV",
+      "default": "checked"
+    },
+    {
+      "key": "providers.youtube",
+      "type": "checkbox",
+      "title": "YouTube",
+      "default": "checked"
+    },
+    {
+      "key": "providers.crunchyroll",
+      "type": "checkbox",
+      "title": "Crunchyroll",
+      "default": "checked"
+    },
+    {
+      "key": "providers.archive",
+      "type": "checkbox",
+      "title": "Internet Archive",
+      "default": "checked"
+    },
+    {
+      "key": "providers.samsungtv",
+      "type": "checkbox",
+      "title": "Samsung TV Plus",
+      "default": "checked"
+    }
+  ]
+}
